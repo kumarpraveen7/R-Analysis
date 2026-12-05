@@ -1,0 +1,208 @@
+country,iso3,ws_start,renew_start,ws_end,renew_end,change_pp,renew_twh_end
+Afghanistan,AFG,0,64.58,,,,
+Albania,ALB,0,96.19,10.64,100,3.8,9.06
+Algeria,DZA,0,0.2,,,,
+American Samoa,ASM,0,0,,,,
+Angola,AGO,0,63.19,,,,
+Antigua and Barbuda,ATG,0,0,,,,
+Argentina,ARG,0.04,32.59,15.72,34,1.41,52.26
+Armenia,ARM,0,21.63,9.69,29.73,8.11,2.56
+Aruba,ABW,0,0,,,,
+Australia,AUS,0.08,8.09,34.27,39.76,31.67,113.69
+Austria,AUT,0.12,72.84,25.43,83.65,10.81,61.26
+Azerbaijan,AZE,0,8.14,1.92,12.34,4.2,3.48
+Bahamas,BHS,0,0,,,,
+Bahrain,BHR,0,0,,,,
+Bangladesh,BGD,0,5.9,2.4,3.01,-2.89,3.14
+Barbados,BRB,0,0,,,,
+Belarus,BLR,0,0.12,1.09,3.03,2.92,1.38
+Belgium,BEL,0.02,1.27,33.11,38.57,37.3,27.8
+Belize,BLZ,0,69.23,,,,
+Benin,BEN,0,0,,,,
+Bhutan,BTN,0,100,,,,
+Bolivia,BOL,0,51.55,4.99,36.11,-15.44,4.92
+Bosnia Herzegovina,BIH,,48.8,7.29,43.65,-5.16,6.4
+Botswana,BWA,0,0,,,,
+Brazil,BRA,0,89.49,26.69,86.86,-2.63,663.34
+Brunei Darussalam,BRN,0,0,,,,
+Bulgaria,BGR,0,6.48,21.75,32.86,26.38,12.51
+Burkina Faso,BFA,0,25.64,,,,
+Burundi,BDI,0,100,,,,
+Cabo Verde,CPV,6.67,6.67,,,,
+Cambodia,KHM,0,6.25,10.64,40.88,34.63,7.26
+Cameroon,CMR,0,98.84,,,,
+Canada,CAN,0.05,60.61,9.33,63.63,3.02,420.05
+Cayman Islands,CYM,0,0,,,,
+Central African Republic,CAF,0,80,,,,
+Chad,TCD,0,0,,,,
+Chile,CHL,0,49.83,38.15,66.37,16.54,58.74
+China,CHN,0.04,16.64,21.9,36.46,19.82,3829.96
+Colombia,COL,0.02,75.36,6.08,77.15,1.79,70.38
+Comoros,COM,0,0,,,,
+Congo,COG,0,100,,,,
+Congo (DRC),COD,0,100,,,,
+Cook Islands (the),COK,0,0,,,,
+Costa Rica,CRI,2.62,99.12,12.79,99.99,0.86,12.93
+Cote d'Ivoire,CIV,0,36.46,,,,
+Croatia,HRV,0,57.54,30.13,76.32,18.78,11.24
+Cuba,CUB,0,6.85,,,,
+Cyprus,CYP,0,0,24.16,25.06,25.06,1.45
+Czechia,CZE,0,3.13,6.61,16.92,13.79,12.78
+Denmark,DNK,11.83,15.54,69.74,91.15,75.62,32.46
+Djibouti,DJI,0,0,,,,
+Dominica,DMA,0,37.5,,,,
+Dominican Republic,DOM,0,7,23.21,30.14,23.15,7.44
+Ecuador,ECU,0,71.51,1.07,79.52,8.01,29.22
+Egypt,EGY,0.11,19.45,7.64,13.78,-5.67,33.3
+El Salvador,SLV,0,55.89,29.16,93.63,37.74,6.52
+Equatorial Guinea,GNQ,0,20,,,,
+Eritrea,ERI,0,0,,,,
+Estonia,EST,0,0.12,37.52,59.81,59.7,3.67
+Eswatini,SWZ,0,98.48,,,,
+Ethiopia,ETH,0,98.82,3.71,100,1.18,33.47
+Falkland Islands (Malvinas),FLK,0,0,,,,
+Faroe Islands,FRO,0,36.36,,,,
+Fiji,FJI,0,72,,,,
+Finland,FIN,0.11,33.41,28.62,56.42,23.01,46.54
+France,FRA,0.01,12.74,14.41,26.64,13.9,152.99
+French Guiana,GUF,0,89.13,,,,
+French Polynesia,PYF,0,29.27,,,,
+Gabon,GAB,0,61.83,,,,
+Gambia,GMB,0,0,,,,
+Georgia,GEO,0,78.8,5.82,80.58,1.77,11.47
+Germany,DEU,1.64,6.22,44.66,58.46,52.24,290.57
+Ghana,GHA,0,91.35,,,,
+Greece,GRC,0.85,7.82,40.56,47.74,39.92,27.64
+Greenland,GRL,0,58.62,,,,
+Grenada,GRD,0,0,,,,
+Guadeloupe,GLP,0.82,9.84,,,,
+Guam,GUM,0,0,,,,
+Guatemala,GTM,0,50.16,,,,
+Guinea,GIN,0,50.62,,,,
+Guinea-Bissau,GNB,0,0,,,,
+Guyana,GUY,0,1.11,,,,
+Haiti,HTI,0,51.85,,,,
+Honduras,HND,0,61.81,,,,
+Hong Kong (SAR of China),HKG,0,0,,,,
+Hungary,HUN,0,0.68,28.61,35.27,34.59,14.15
+Iceland,ISL,0,100,0.1,100,0,18.27
+India,IND,0.28,14.05,14.82,24.56,10.52,514.05
+Indonesia,IDN,0.05,19.02,0.37,15.81,-3.21,83.49
+Iran,IRN,0.03,3.2,0.85,3.85,0.66,15.37
+Iraq,IRQ,0,1.91,,,,
+Ireland,IRL,1.06,5.04,42.44,47.84,42.8,14.92
+Israel,ISR,0,0.07,16.74,16.93,16.86,13.9
+Italy,ITA,0.22,18.84,24.93,48.69,29.84,129.12
+Jamaica,JAM,0,4.58,,,,
+Japan,JPN,0.04,9.19,12.03,23.89,14.71,245.46
+Jordan,JOR,0,0.54,,,,
+Kazakhstan,KAZ,0,14.59,5.91,14.29,-0.29,17.81
+Kenya,KEN,0,40.37,27.77,90.86,50.49,13.9
+Kiribati,KIR,0,0,,,,
+Kosovo,XKX,0,1.69,6.75,10.75,9.06,0.63
+Kuwait,KWT,0,0,2.36,2.36,2.36,2.11
+Kyrgyzstan,KGZ,0,85.49,0.61,93.51,8.02,12.09
+Lao PDR,LAO,0,89.86,,,,
+Latvia,LVA,0,68.12,16.68,73.5,5.38,4.58
+Lebanon,LBN,0,4.42,,,,
+Lesotho,LSO,0,100,,,,
+Liberia,LBR,0,0,,,,
+Libya,LBY,0,0,,,,
+Lithuania,LTU,0,3.06,63.6,77.7,74.65,6.87
+Luxembourg,LUX,5,40,64.49,92.28,52.28,1.63
+Macao (SAR of China),MAC,0,0,,,,
+Madagascar,MDG,0,63.95,,,,
+Malawi,MWI,0,90.08,,,,
+Malaysia,MYS,0,10.82,3.89,21.02,10.2,44.55
+Maldives,MDV,0,0,,,,
+Mali,MLI,0,26.41,,,,
+Malta,MLT,0,0,15.94,16.47,16.47,0.37
+Mauritania,MRT,0,7.14,,,,
+Mauritius,MUS,0,29.38,,,,
+Mexico,MEX,0.01,19.38,12.57,21.58,2.21,84.12
+Moldova,MDA,0,7.16,26.54,37.42,30.26,1.25
+Mongolia,MNG,0,0,9.73,10.32,10.32,1.06
+Montenegro,MNE,,,15.39,74.57,,1.81
+Montserrat,MSR,0,0,,,,
+Morocco,MAR,0.44,5.62,24.73,26.81,21.19,12.42
+Mozambique,MOZ,0,99.9,,,,
+Myanmar,MMR,0,36.67,,,,
+Namibia,NAM,0,97.22,,,,
+Nauru,NRU,0,0,,,,
+Nepal,NPL,0,98.18,,,,
+Netherlands,NLD,0.95,3.37,46.07,51.21,47.83,69.15
+New Caledonia,NCL,0.61,27.44,,,,
+New Zealand,NZL,0.31,71.75,11.29,88.25,16.49,39.09
+Nicaragua,NIC,0,21.49,,,,
+Niger,NER,0,0,,,,
+Nigeria,NGA,0,38.26,6.99,36.52,-1.74,16.64
+North Korea,PRK,0,52.33,,,,
+North Macedonia,MKD,0,17.18,24.7,45.39,28.21,2.91
+Norway,NOR,0.02,99.71,8.87,99,-0.72,159.43
+Oman,OMN,0,0,11.92,11.92,11.92,6.61
+Pakistan,PAK,0,25.85,23.41,46.87,21.02,80
+Palestine (State of),PSE,0,0,,,,
+Panama,PAN,0,70.35,,,,
+Papua New Guinea,PNG,0,42.4,,,,
+Paraguay,PRY,0,100,0.11,100,0,45.4
+Peru,PER,0,81.98,7.85,64.15,-17.83,39.34
+Poland,POL,0,1.63,25.18,31.22,29.6,53.94
+Portugal,PRT,0.39,29.78,44.13,80.88,51.1,41.35
+Puerto Rico,PRI,0,0.69,8.02,8.09,7.4,1.62
+Qatar,QAT,0,0,,,,
+Reunion,REU,,46.59,,,,
+Romania,ROU,0,28.67,21.92,47.1,18.43,23.5
+Russia,RUS,0,18.7,0.57,17.39,-1.32,207.66
+Rwanda,RWA,0,62.5,,,,
+Saint Kitts and Nevis,KNA,0,0,,,,
+Saint Lucia,LCA,0,0,,,,
+Saint Pierre and Miquelon,SPM,0,0,,,,
+Saint Vincent and the Grenadines,VCT,0,30,,,,
+Samoa,WSM,0,50,,,,
+Sao Tome and Principe,STP,0,33.33,,,,
+Saudi Arabia,SAU,0,0,4.84,4.84,4.84,22.97
+Senegal,SEN,0,3.36,,,,
+Serbia,SRB,0,30.74,5.39,28.54,-2.2,10.38
+Seychelles,SYC,0,0,,,,
+Sierra Leone,SLE,0,11.11,,,,
+Singapore,SGP,0,1.55,2.72,5.52,3.97,3.32
+Slovakia,SVK,0,14.98,2.46,18.67,3.69,5.43
+Slovenia,SVN,0,28.66,10.22,39.59,10.93,5.88
+Solomon Islands,SLB,0,0,,,,
+Somalia,SOM,0,0,,,,
+South Africa,ZAF,0,0.75,12.7,13.65,12.9,33.14
+South Korea,KOR,0.01,1.42,6.61,10.45,9.04,65.63
+Spain,ESP,2.15,15.61,42.25,55.84,40.23,161
+Sri Lanka,LKA,0,47.34,15.65,58.35,11.01,10.84
+Sudan,SDN,0,50,,,,
+Suriname,SUR,0,73.96,,,,
+Sweden,SWE,0.32,57.25,25.45,71.35,14.1,121.5
+Switzerland,CHE,0.01,56.99,12.36,67.82,10.83,44.1
+Syria,SYR,0,12.91,,,,
+Taiwan (China),TWN,0,3.04,9.75,12.42,9.39,35.89
+Tajikistan,TJK,0,98.46,0.1,94.39,-4.06,22.7
+Tanzania (the United Republic of),TZA,0,86.4,,,,
+Thailand,THA,0,6.72,6.76,21.67,14.95,43.45
+The Philippines,PHL,0,42.89,8.24,26.99,-15.91,34.91
+Togo,TGO,0,55.56,,,,
+Tonga,TON,0,0,,,,
+Trinidad and Tobago,TTO,0,0.37,,,,
+Tunisia,TUN,0.19,0.76,6.93,6.97,6.21,1.6
+Turkmenistan,TKM,0,0,,,,
+Turks and Caicos Islands,TCA,0,0,,,,
+Türkiye,TUR,0.02,25.05,21.67,43.26,18.2,153.07
+Uganda,UGA,0,99.37,,,,
+Ukraine,UKR,0.01,6.56,,,,
+United Arab Emirates,ARE,0,0,9.99,10.4,10.4,19.18
+United Kingdom,GBR,0.25,2.63,36.04,51.82,49.2,152.19
+United States,USA,0.16,9.23,18.88,25.64,16.41,1158.8
+Uruguay,URY,0,93.41,45.75,97.85,4.44,11.74
+Uzbekistan,UZB,0,7.53,12.43,19.67,12.13,17.11
+Vanuatu,VUT,0,0,,,,
+Venezuela,VEN,0,73.75,,,,
+Viet Nam,VNM,0,54.78,14.74,46.05,-8.74,151.51
+Virgin Islands (British),VGB,0,0,,,,
+Virgin Islands (U.S.),VIR,0,0,,,,
+Yemen,YEM,0,0,,,,
+Zambia,ZMB,0,99.48,,,,
+Zimbabwe,ZWE,0,45.64,,,,

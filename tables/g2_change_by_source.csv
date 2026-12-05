@@ -1,0 +1,97 @@
+period,area,source,start_twh,end_twh,change_twh,change_pct,pct_of_demand_change
+2005-2015,World,Demand,18183.5,24063.5,5880,32.3,100
+2005-2015,World,Wind and solar,108.4,1086,977.5,5.4,16.6
+2005-2015,World,"Hydro, bioenergy and other renewables",3182.4,4433.6,1251.2,6.9,21.3
+2005-2015,World,Nuclear,2727,2533.4,-193.5,-1.1,-3.3
+2005-2015,World,Fossil,12165.8,16010.5,3844.7,21.1,65.4
+2005-2015,World,Net imports,0,0,0,0,0
+2005-2015,Asia,Demand,5946.5,10423,4476.4,75.3,100
+2005-2015,Asia,Wind and solar,11.9,318.9,307,5.2,6.9
+2005-2015,Asia,"Hydro, bioenergy and other renewables",814.1,1741.1,927,15.6,20.7
+2005-2015,Asia,Nuclear,555.5,422.3,-133.2,-2.2,-3
+2005-2015,Asia,Fossil,4565,7940.6,3375.6,56.8,75.4
+2005-2015,Asia,Net imports,0,0,0,0,0
+2005-2015,Middle East,Demand,660.7,1126.3,465.6,70.5,100
+2005-2015,Middle East,Wind and solar,0.1,2,2,0.3,0.4
+2005-2015,Middle East,"Hydro, bioenergy and other renewables",25.9,17,-8.9,-1.4,-1.9
+2005-2015,Middle East,Nuclear,0,3.5,3.5,0.5,0.8
+2005-2015,Middle East,Fossil,634.7,1103.8,469,71,100.7
+2005-2015,Middle East,Net imports,0,0,0,0,0
+2005-2015,Africa,Demand,560.8,790.2,229.4,40.9,100
+2005-2015,Africa,Wind and solar,0.8,12.3,11.5,2,5
+2005-2015,Africa,"Hydro, bioenergy and other renewables",93.2,129.9,36.7,6.5,16
+2005-2015,Africa,Nuclear,11.3,12.2,1,0.2,0.4
+2005-2015,Africa,Fossil,455.5,635.8,180.3,32.1,78.6
+2005-2015,Africa,Net imports,0,0,0,0,0
+2005-2015,Latin America and Caribbean,Demand,1183.2,1624.4,441.2,37.3,100
+2005-2015,Latin America and Caribbean,Wind and solar,0.5,43.4,42.8,3.6,9.7
+2005-2015,Latin America and Caribbean,"Hydro, bioenergy and other renewables",678.3,778,99.8,8.4,22.6
+2005-2015,Latin America and Caribbean,Nuclear,27.5,33.8,6.3,0.5,1.4
+2005-2015,Latin America and Caribbean,Fossil,476.9,769.2,292.3,24.7,66.3
+2005-2015,Latin America and Caribbean,Net imports,0,0,0,0,0
+2005-2015,Oceania,Demand,282.6,308.9,26.3,9.3,100
+2005-2015,Oceania,Wind and solar,2,20.6,18.6,6.6,70.5
+2005-2015,Oceania,"Hydro, bioenergy and other renewables",48.3,52.7,4.4,1.5,16.6
+2005-2015,Oceania,Nuclear,0,0,0,0,0
+2005-2015,Oceania,Fossil,232.2,235.6,3.4,1.2,12.9
+2005-2015,Oceania,Net imports,0,0,0,0,0
+2005-2015,North America,Demand,4655.8,4745.6,89.8,1.9,100
+2005-2015,North America,Wind and solar,19.9,259.6,239.7,5.1,267
+2005-2015,North America,"Hydro, bioenergy and other renewables",706,719.3,13.3,0.3,14.9
+2005-2015,North America,Nuclear,873.4,898.3,24.9,0.5,27.7
+2005-2015,North America,Fossil,3056.5,2868.4,-188.1,-4,-209.5
+2005-2015,North America,Net imports,0,0,0,0,0
+2005-2015,Europe,Demand,4894,5045.2,151.2,3.1,100
+2005-2015,Europe,Wind and solar,73.1,429.2,356.1,7.3,235.4
+2005-2015,Europe,"Hydro, bioenergy and other renewables",816.6,995.6,179,3.7,118.3
+2005-2015,Europe,Nuclear,1259.2,1163.2,-96,-2,-63.5
+2005-2015,Europe,Fossil,2745,2457.2,-287.8,-5.9,-190.3
+2005-2015,Europe,Net imports,0,0,0,0,0
+2015-2025,World,Demand,24063.5,31984.4,7920.8,32.9,100
+2015-2025,World,Wind and solar,1086,5578.2,4492.3,18.7,56.7
+2015-2025,World,"Hydro, bioenergy and other renewables",4433.6,5204.7,771.1,3.2,9.7
+2015-2025,World,Nuclear,2533.4,2805,271.6,1.1,3.4
+2015-2025,World,Fossil,16010.5,18396.4,2385.8,9.9,30.1
+2015-2025,World,Net imports,0,0,0,0,0
+2015-2025,Asia,Demand,10423,16834.6,6411.6,61.5,100
+2015-2025,Asia,Wind and solar,318.9,2963.1,2644.2,25.4,41.2
+2015-2025,Asia,"Hydro, bioenergy and other renewables",1741.1,2377.9,636.8,6.1,9.9
+2015-2025,Asia,Nuclear,422.3,847.7,425.4,4.1,6.6
+2015-2025,Asia,Fossil,7940.6,10645.9,2705.3,26,42.2
+2015-2025,Asia,Net imports,0,0,0,0,0
+2015-2025,Middle East,Demand,1126.3,1604.3,478,42.4,100
+2015-2025,Middle East,Wind and solar,2,87.6,85.5,7.6,17.9
+2015-2025,Middle East,"Hydro, bioenergy and other renewables",17,16.6,-0.4,0,-0.1
+2015-2025,Middle East,Nuclear,3.5,44.4,40.9,3.6,8.6
+2015-2025,Middle East,Fossil,1103.8,1455.7,352,31.2,73.6
+2015-2025,Middle East,Net imports,0,0,0,0,0
+2015-2025,Africa,Demand,790.2,1007.5,217.3,27.5,100
+2015-2025,Africa,Wind and solar,12.3,88.9,76.6,9.7,35.3
+2015-2025,Africa,"Hydro, bioenergy and other renewables",129.9,192.2,62.3,7.9,28.7
+2015-2025,Africa,Nuclear,12.2,10.2,-2,-0.3,-0.9
+2015-2025,Africa,Fossil,635.8,716.2,80.4,10.2,37
+2015-2025,Africa,Net imports,0,0,0,0,0
+2015-2025,Latin America and Caribbean,Demand,1624.4,1900.5,276.1,17,100
+2015-2025,Latin America and Caribbean,Wind and solar,43.4,349.2,305.8,18.8,110.8
+2015-2025,Latin America and Caribbean,"Hydro, bioenergy and other renewables",778,850.2,72.2,4.4,26.1
+2015-2025,Latin America and Caribbean,Nuclear,33.8,36.7,2.8,0.2,1
+2015-2025,Latin America and Caribbean,Fossil,769.2,664.5,-104.7,-6.4,-37.9
+2015-2025,Latin America and Caribbean,Net imports,0,0,0,0,0
+2015-2025,Oceania,Demand,308.9,342.9,34,11,100
+2015-2025,Oceania,Wind and solar,20.6,103.9,83.4,27,244.9
+2015-2025,Oceania,"Hydro, bioenergy and other renewables",52.7,52.4,-0.3,-0.1,-0.7
+2015-2025,Oceania,Nuclear,0,0,0,0,0
+2015-2025,Oceania,Fossil,235.6,186.6,-49.1,-15.9,-144.1
+2015-2025,Oceania,Net imports,0,0,0,0,0
+2015-2025,North America,Demand,4745.6,5180.6,435,9.2,100
+2015-2025,North America,Wind and solar,259.6,914.8,655.2,13.8,150.6
+2015-2025,North America,"Hydro, bioenergy and other renewables",719.3,664.5,-54.8,-1.2,-12.6
+2015-2025,North America,Nuclear,898.3,869.6,-28.7,-0.6,-6.6
+2015-2025,North America,Fossil,2868.4,2731.6,-136.7,-2.9,-31.4
+2015-2025,North America,Net imports,0,0,0,0,0
+2015-2025,Europe,Demand,5045.2,5113.9,68.7,1.4,100
+2015-2025,Europe,Wind and solar,429.2,1070.7,641.5,12.7,933.4
+2015-2025,Europe,"Hydro, bioenergy and other renewables",995.6,1050.9,55.3,1.1,80.5
+2015-2025,Europe,Nuclear,1163.2,996.4,-166.8,-3.3,-242.7
+2015-2025,Europe,Fossil,2457.2,1995.9,-461.3,-9.1,-671.2
+2015-2025,Europe,Net imports,0,0,0,0,0
