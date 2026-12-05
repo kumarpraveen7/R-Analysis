@@ -1,1 +1,3 @@
 # R-Analysis
+
+Climate change concerns have intensified dialogue surrounding the emphasis on renewable electricity. However, the extent of renewable electricity adoption varies between regions and countries. In the past, electricity usage has tracked economic patterns like expansion and crises. However, electricity demand is now expected to outpace economic growth around the globe through 2030. Beyond this, while policy-makers make claims about a transition to renewable electricity, its application does not always take place. I used Ember’s Yearly Electricity Data to investigate how the global share of renewable electricity generation has changed between 2000 and 2025 and delve further into the renewable electricity usage of the regions around the world.  
